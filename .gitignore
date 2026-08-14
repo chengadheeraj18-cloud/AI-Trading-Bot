@@ -1,0 +1,41 @@
+# Secret keys — NEVER upload!
+.env
+
+# Personal notes
+Bot Commands.txt
+Daily Trading Reports.txt
+N8N Local Host log in.txt
+
+# Database
+data/trading_bot.db
+data/raw/
+data/processed/
+data/backtest/
+
+# AI Models
+models/saved/*.pkl
+models/saved/*.json
+
+# Logs
+logs/
+reports/
+
+# Debug scripts
+clear_trades.py
+diagnose2.py
+diagnose_backtest.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/
